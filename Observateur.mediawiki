@@ -1,6 +1,6 @@
 =Observateur=
 
-![Image](https://refactoring.guru/images/patterns/diagrams/observer/solution2-fr-2x.png?id=9698c9840c07db0f32803abebc24fff5)
+<img src="https://refactoring.guru/images/patterns/diagrams/observer/solution2-fr-2x.png?id=9698c9840c07db0f32803abebc24fff5"/>
 
 ==Définition==
 
