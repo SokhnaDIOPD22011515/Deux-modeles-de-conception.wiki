@@ -22,7 +22,7 @@ Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pa
 
 ===Pseudo Code===
 
-<code>
+```txt
 // Interface pour les observateurs
 interface Observateur {
     méthode mettreÀJour(état: any)
@@ -85,7 +85,7 @@ fonction principal() {
 }
 
 // Exécution de l'exemple principal()
-</code>
+```
 
 ====Explications====
 
