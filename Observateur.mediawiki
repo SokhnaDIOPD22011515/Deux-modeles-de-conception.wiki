@@ -1,5 +1,7 @@
 =Observateur=
 
+![Alt text](URL)
+
 ==Définition==
 
 L’Observateur est un ''patron de conception'' comportemental qui permet de mettre en place un '''mécanisme de souscription''' pour envoyer <u>des notifications</u> à plusieurs objets, au sujet d’événements concernant les objets qu’ils observent.
@@ -14,4 +16,8 @@ Le système pourrait agir différemment, l’objet '''B''' pourrait annoncer cha
 Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pas être informé des changements d’état de '''B'''. Dans ce cas, '''C''' se retrouverait dérangé par de multiples annonces de la part de '''B''' qui ne le concerne pas.
 
 ==Solution au problème==
+===Diagramme UML===
+
+<center>![Alt text](URL)  ![Alt text](URL)</center>
+
 ==Les limites de cette solution==
