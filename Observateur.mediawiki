@@ -1,5 +1,11 @@
 =Observateur=
 ==Définition==
 ==Problème à résoudre==
+Soit deux objets, un A et un B.
+
+L’objet A souhaite être tenu informé de tout changement d’état de B. Pour se faire, il va constamment aller vérifier l’état de ce dernier. Si l’état de B ne change pas, ces vérifications continues seront inutiles.
+
+Le système pourrait agir différemment, l’objet B pourrait annoncer chacun de ces changements d’état, de ce fait, l’objet A ne sera plus obligé d’aller vérifier constamment.
+Le problème qui peut se poser, c’est si un autre objet C ne souhaite pas être informé des changements d’état de B. Dans ce cas, C se retrouverait dérangé par de multiples annonces de la part de B qui ne le concerne pas.
 ==Solution au problème==
 ==Les limites de cette solution==
