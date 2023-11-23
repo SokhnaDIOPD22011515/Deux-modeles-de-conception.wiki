@@ -91,7 +91,7 @@ fonction principal() {
 
 ===Implémentation en java===
 
-<code>
+```java
 import java.util.ArrayList;
 import java.util.List;
 
@@ -173,7 +173,7 @@ public class ExempleObservateur {
          */
     }
 }
-</code>
+```
 
 ====Explications====
 
