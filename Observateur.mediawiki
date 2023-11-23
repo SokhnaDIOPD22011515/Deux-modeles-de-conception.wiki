@@ -22,7 +22,70 @@ Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pa
 
 ===Pseudo Code===
 
+<code>
+// Interface pour les observateurs
+interface Observateur {
+    méthode mettreÀJour(état: any)
+}
 
+// Classe sujet (objet observé)
+classe Sujet {
+    privé état: any
+    privé observateurs: Liste d'Observateurs
+
+    méthode ajouterObservateur(obs: Observateur) {
+        observateurs.ajouter(obs)
+    }
+
+    méthode supprimerObservateur(obs: Observateur) {
+        observateurs.retirer(obs)
+    }
+
+    méthode notifierObservateurs() {
+        pour chaque observateur dans observateurs {
+            observateur.mettreÀJour(état)
+        }
+    }
+
+    méthode définirÉtat(nouvelÉtat: any) {
+        état = nouvelÉtat
+        notifierObservateurs()
+    }
+}
+
+// Classe observateur concret
+classe ObservateurConcret implémente Observateur {
+    privé nom: Chaîne
+
+    méthode ObservateurConcret(nom: Chaîne) {
+        this.nom = nom
+    }
+
+    méthode mettreÀJour(état: any) {
+        afficher("Observateur " + nom + " mis à jour avec nouvel état : " + état)
+    }
+}
+
+// Exemple d'utilisation
+fonction principal() {
+    sujet = nouveau Sujet()
+
+    observateur1 = nouveau ObservateurConcret("Observateur 1")
+    observateur2 = nouveau ObservateurConcret("Observateur 2")
+
+    sujet.ajouterObservateur(observateur1)
+    sujet.ajouterObservateur(observateur2)
+
+    sujet.définirÉtat("Nouvel état 1")
+    sujet.définirÉtat("Nouvel état 2")
+
+    sujet.supprimerObservateur(observateur1)
+
+    sujet.définirÉtat("Nouvel état 3")
+}
+
+// Exécution de l'exemple principal()
+</code>
 
 ====Explications====
 
