@@ -20,4 +20,14 @@ Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pa
 
 <center>![Alt text](URL)  ![Alt text](URL)</center>
 
+===Pseudo Code===
+
+
+
+====Explications====
+
+===Implémentation===
+
+====Explications====
+
 ==Les limites de cette solution==
