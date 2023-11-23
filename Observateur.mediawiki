@@ -1,0 +1,5 @@
+=Observateur=
+==Définition==
+==Problème à résoudre==
+==Solution au problème==
+==Les limites de cette solution==
