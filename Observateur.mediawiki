@@ -1,6 +1,6 @@
 =Observateur=
 
-[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/_edf5a047-c069-4571-ba45-10db0e42bf6f.jpg]]
 
 ==Définition==
 
@@ -18,7 +18,7 @@ Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pa
 ==Solution au problème==
 ===Diagramme UML===
 
-<center>![Alt text](URL)  ![Alt text](URL)</center>
+<center>[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204824.png]]  [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]</center>
 
 ===Pseudo Code===
 
