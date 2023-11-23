@@ -1,6 +1,6 @@
 =Observateur=
 
-<img src="https://refactoring.guru/images/patterns/diagrams/observer/solution2-fr-2x.png?id=9698c9840c07db0f32803abebc24fff5"/>
+<img src="https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png"/>
 
 ==Définition==
 
