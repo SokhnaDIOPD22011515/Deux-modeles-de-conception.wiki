@@ -89,7 +89,91 @@ fonction principal() {
 
 ====Explications====
 
-===Implémentation===
+===Implémentation en java===
+
+<code java>
+import java.util.ArrayList;
+import java.util.List;
+
+// Sujet observable
+interface Sujet {
+    void ajouterObservateur(Observateur observateur);
+    void supprimerObservateur(Observateur observateur);
+    void notifierObservateurs(String message);
+}
+
+// Observateur
+interface Observateur {
+    void mettreAJour(String message);
+}
+
+// Implémentation du sujet observable
+class SujetConcret implements Sujet {
+    private List<Observateur> observateurs = new ArrayList<>();
+
+    @Override
+    public void ajouterObservateur(Observateur observateur) {
+        observateurs.add(observateur);
+    }
+
+    @Override
+    public void supprimerObservateur(Observateur observateur) {
+        observateurs.remove(observateur);
+    }
+
+    @Override
+    public void notifierObservateurs(String message) {
+        for (Observateur observateur : observateurs) {
+            observateur.mettreAJour(message);
+        }
+    }
+}
+
+// Implémentation d'un observateur
+class ObservateurConcret implements Observateur {
+    private String nom;
+
+    public ObservateurConcret(String nom) {
+        this.nom = nom;
+    }
+
+    @Override
+    public void mettreAJour(String message) {
+        System.out.println("Observateur " + nom + " a reçu le message : " + message);
+    }
+}
+
+public class ExempleObservateur {
+    public static void main(String[] args) {
+        // Création du sujet observable
+        SujetConcret sujet = new SujetConcret();
+
+        // Création des observateurs
+        Observateur observateur1 = new ObservateurConcret("Observateur 1");
+        Observateur observateur2 = new ObservateurConcret("Observateur 2");
+
+        // Ajout des observateurs au sujet
+        sujet.ajouterObservateur(observateur1);
+        sujet.ajouterObservateur(observateur2);
+
+        // Notification des observateurs
+        sujet.notifierObservateurs("Nouvelle mise à jour disponible!");
+
+        // Suppression d'un observateur
+        sujet.supprimerObservateur(observateur1);
+
+        // Nouvelle notification après suppression
+        sujet.notifierObservateurs("Correction de bugs importante!");
+
+        /*
+         * Sortie attendue :
+         * Observateur Observateur 1 a reçu le message : Nouvelle mise à jour disponible!
+         * Observateur Observateur 2 a reçu le message : Nouvelle mise à jour disponible!
+         * Observateur Observateur 2 a reçu le message : Correction de bugs importante!
+         */
+    }
+}
+</code>
 
 ====Explications====
 
