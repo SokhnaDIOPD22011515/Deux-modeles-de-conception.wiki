@@ -6,13 +6,9 @@ Un décorateur permet d'attacher dynamiquement de nouvelles responsabilités à 
 <code>Vous pouvez aussi utiliser <sub>indice</sub> et <sup>exposant</sup>.</code>
 
 === Résolution ===
-<syntaxhighlight lang="java" line>
-class HelloWorldApp {
-    public static void main(String[] args) {
-        System.out.println("Hello World!"); //Affiche la chaîne.
-    }
-}
-</syntaxhighlight>
+
+
+
 === Solution ===
 
 === Les limites de notre/nos solutions ===
