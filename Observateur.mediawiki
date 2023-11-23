@@ -6,7 +6,7 @@ L’Observateur est un _patron_ de conception comportemental qui permet de mettr
 
 ==Problème à résoudre==
 
-Soit deux objets, un **A** et un **B**.
+Soit deux objets, un '''A''' et un **B**.
 
 L’objet **A** souhaite être tenu informé de tout changement d’état de **B**. Pour se faire, il va constamment aller vérifier l’état de ce dernier. Si l’état de **B** ne change pas, ces vérifications continues seront inutiles.
 
