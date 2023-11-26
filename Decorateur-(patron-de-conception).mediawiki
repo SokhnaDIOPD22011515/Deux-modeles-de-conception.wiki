@@ -77,8 +77,4 @@ Le décorateur présente beaucoup d'avantages :
 
 Cependant, elle vient ses propres limites qu'il faut prendre en compte lors de son implémentation :
 
-
-
-
-
 * Retirer seulement une couche sans retirer les suivantes est délicat
