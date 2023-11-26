@@ -1,8 +1,8 @@
 === Définition ===
 
-Le Décorateur est un patron de conception structurelle qui permet d'ajouter ou supprimer dynamiquement des propriétés (ou des responsabilités) à un objet.
+* Le Décorateur est un patron de conception structurelle qui permet d'ajouter ou supprimer dynamiquement des propriétés (ou des responsabilités) à un objet.
 
-Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
+* Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
 
 https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/assets/115540747/8e40685e-9d39-45ca-a739-6b602f0ee2dc
 
