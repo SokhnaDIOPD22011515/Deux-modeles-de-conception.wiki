@@ -81,7 +81,7 @@ public class Sucre extends BoissonDecorateur
 * Le décorateur présente beaucoup d'avantages :
 
 - Permet d'étendre le comportement d'un objet dynamiquement sans avoir à créer de nouvelles classes, faisant ainsi économiser de la place.<br />
-- Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code.<br />
+- Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code.
 
 * Cependant, elle vient ses propres limites qu'il faut prendre en compte lors de son implémentation : 
 
