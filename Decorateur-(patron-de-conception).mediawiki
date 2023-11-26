@@ -1,10 +1,10 @@
 == Définition ==
 
-* Le Décorateur est un patron de conception structurelle qui permet d'ajouter ou supprimer dynamiquement des propriétés (ou des responsabilités) à un objet.
+Le Décorateur est un patron de conception structurelle qui permet d'ajouter ou supprimer dynamiquement des propriétés (ou des responsabilités) à un objet.
 
-* Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
+Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
 
-Son implémentation se fait ainsi :
+* Son implémentation se fait ainsi :
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_Observateur_d%C3%A9finition.png]]
 
@@ -12,11 +12,11 @@ Son implémentation se fait ainsi :
 Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
 Le client peut choisir un café ou un thé, et peut y ajouter du lait ou du sucre ou les deux.
 
-Une architecture que l'on ferait naturellement serait ainsi :
+* Une architecture que l'on ferait naturellement serait ainsi :
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_boisson.png]]
 
-Or, si le café se retrouve à agrandir son menu, ce diagramme deviendrait beaucoup trop complexe : 
+* Or, si le café se retrouve à agrandir son menu, ce diagramme deviendrait beaucoup trop complexe : 
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_boisson_étendu.png]]
 
@@ -24,13 +24,64 @@ Le Décorateur vise à éviter cette problématique.
 
 == Solution et démonstration ==
 
-L'implémentation d'un décorateur pour ce café se ferait ainsi : 
+* L'implémentation d'un décorateur pour ce café se ferait ainsi : 
 
-[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_cafe.png]]
-[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_cafe2.png]]
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagramme_cafe2.png]]
 
+* Les Composants sont les boissons, auxquelles nous pouvons ajouter tous les Décorateurs que l'on souhaite de cette manière :
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_cafe.png]]
-== Solution ==
 
-== Les limites de notre/nos solutions ==
+* Dorénavant, nous pouvons sans soucis agrandir le menu :
+
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagramme_cafe.png]]
+
+'''
+public interface Boisson 
+{
+  public void boire();
+}
+
+public class Cafe implements Boisson 
+{
+  public void boire() 
+  {
+    System.out.println("C'est un très bon café");
+  }
+}
+
+public class BoissonDecorateur implements Boisson 
+{
+  protected Boisson boisson;
+  public BoissonDecorateur(Boisson boisson) 
+  {
+    this.boisson = boisson;
+  }
+  public void boire(){
+  System.out.println("C'est une très bonne boisson !");
+  }
+}
+
+public class Sucre extends BoissonDecorateur 
+{
+   public Sucre(Boisson boissonPersonalise) 
+   {
+       super(boissonPersonalise);
+       System.out.println("On rajoute du sucre.");
+   }
+   @Override
+   public void boire() {
+       this.boisson.boire();
+       System.out.println("La boisson est sucrée !");
+   }
+}
+'''
+
+== Les limites du décorateur ==
+
+* Le décorateur présente beaucoup d'avantages :
+ - Permet d'étendre le comportement d'un objet dynamiquement sans avoir à créer de nouvelles classes, faisant ainsi économiser de la place
+ - Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code
+
+* Cependant, elle vient ses propres limites qu'il faut prendre en compte lors de son implémentation :
+ - Retirer seulement une couche sans retirer les suivantes est délicat
