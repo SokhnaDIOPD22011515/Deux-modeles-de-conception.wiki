@@ -22,7 +22,7 @@ Un client souhaite être tenu informé des derniers produits Apple sortis, pour 
 
 Le magasin pourrait faire des annonces à chaque sortie de nouveau produit pour éviter à leurs clients des aller retour inutiles. Mais cela pourrait déranger les personnes qui ne sont pas intéressées par leur produits.
 
-On aimerait donc trouver un moyen d’informer seulement les clients intéressés par la sortie des nouveaux produits Apple.
+On aimerait donc trouver un moyen d’informer seulement les clients intéressés par la sortie des nouveaux produits Apple et leur éviter des allers-retours potentiellement inutiles.
 
 
 ==Solution au problème==
@@ -41,16 +41,15 @@ Le magasin Apple va tenir une liste de souscripteurs, lorsqu'un client est inté
 
 Le magasin va donc procéder ainsi pour tous les clients de sa liste d'abonnés en les notifiant à chaque sortie de nouveaux produits et donc leur éviter des vérifications inutiles.
 
-Ce système de diffusion personnalisé permet donc de ne pas déranger les clients qui ne sont pas intéressés par les nouveautés de la marque.
+Ce système de diffusion personnalisé permet donc de ne pas déranger les clients qui ne sont pas intéressés par les nouveautés de la marque et de ne prévenir que les clients intéressés.
 
 ===Fonctionnement===
 
 D’un point de vue technique, ce modèle s’implémente de la manière suivante :
 
-* Une classe Publisher (qui représente l’objet Diffuseur). Elle prend en attribut une liste de Souscripteur (Subscriber) et un état pouvant varier. Elle possède plusieurs méthodes dont celle d’ajout et de suppression de Souscripteur à la liste et une autre pour notifier tous les Souscripteur de la liste à chaque changement de son état.
+* Une classe Sujet (qui représente l’objet Diffuseur). Elle prend en attribut une liste de Observateur(Souscripteur) et un état pouvant varier. Elle possède plusieurs méthodes dont celle d’ajout et de suppression de Souscripteur à la liste et deux autres pour notifier tous les Souscripteur de la liste et l'appeler à chaque changement de son état.
 
-* Une classe Subscriber (qui représente l’objet Souscripteur). Elle possède une méthode ‘update()’ qui lui permet de réagir au changement d’état du Publisher pour lequel il est souscrit (c’est-à-dire qu’il fait partie de sa liste) notamment en affichant un message de confirmation. Cette méthode est appelée par le Publisher à chaque changement de son état.
-Elle possède également une méthode ‘abonne(publisher)’, (qui appellera la méthode d’ajout de Souscripteur) pour s’ajouter elle-même dans la liste du Publisher en paramètre. Pour se désabonner c’est le même principe.
+* Une classe Observateur. Elle possède une méthode ‘mettreAJour()’ qui lui permet de réagir au changement d’état du Sujet pour lequel elle est souscrite (c’est-à-dire qu’il fait partie de sa liste) notamment en affichant un message de confirmation. Cette méthode est appelée par le Sujet à chaque changement de son état.
 
 ===Diagramme UML===
 
@@ -213,11 +212,10 @@ public class ExempleObservateur {
 }
 ```
 
-====Explications====
-
 
 
 ==Les limites de cette solution==
 
 ==Conclusion ==
+
 Ce modèle de conception est donc idéal dans les situations où plusieurs objets doivent réagir au changement d'état d’un autre objet.
