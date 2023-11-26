@@ -71,8 +71,10 @@ public class Sucre extends BoissonDecorateur {
 == Les limites du décorateur ==
 
 Le décorateur présente beaucoup d'avantages :
- - Permet d'étendre le comportement d'un objet dynamiquement sans avoir à créer de nouvelles classes, faisant ainsi économiser de la place
- - Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code
+ 
+Permet d'étendre le comportement d'un objet dynamiquement sans avoir à créer de nouvelles classes, faisant ainsi économiser de la place
+Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code
 
 Cependant, elle vient ses propres limites qu'il faut prendre en compte lors de son implémentation :
- - Retirer seulement une couche sans retirer les suivantes est délicat
+ 
+Retirer seulement une couche sans retirer les suivantes est délicat
