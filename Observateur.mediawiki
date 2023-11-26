@@ -134,7 +134,7 @@ import java.util.List;
 
 // Observateur
 
-interface Observateur {
+Interface Observateur {
     void mettreAJour(String message);
 }
 
@@ -142,7 +142,7 @@ interface Observateur {
 
 class Sujet {
     private List<Observateur> observateurs = new ArrayList<>();
-    private String etat
+    private String etat;
 
     public void ajouterObservateur(Observateur observateur) {
         observateurs.add(observateur);
@@ -160,7 +160,7 @@ class Sujet {
 
     public void definirEtat(String etat) {
         this.etat = etat;
-        this.notifierObservateurs()
+        this.notifierObservateurs();
     }
 
 }
