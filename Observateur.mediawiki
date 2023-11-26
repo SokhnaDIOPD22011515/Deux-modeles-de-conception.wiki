@@ -24,6 +24,8 @@ Le magasin pourrait faire des annonces à chaque sortie de nouveau produit pour 
 
 On aimerait donc trouver un moyen d’informer seulement les clients intéressés par la sortie des nouveaux produits Apple et leur éviter des allers-retours potentiellement inutiles.
 
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/exemple concret.jpg]]
+
 
 ==Solution au problème==
 
@@ -129,38 +131,36 @@ fonction principal() {
 import java.util.ArrayList;
 import java.util.List;
 
-// Sujet observable
-interface Sujet {
-    void ajouterObservateur(Observateur observateur);
-    void supprimerObservateur(Observateur observateur);
-    void notifierObservateurs(String message);
-}
 
 // Observateur
 interface Observateur {
     void mettreAJour(String message);
 }
 
-// Implémentation du sujet observable
-class SujetConcret implements Sujet {
+// Sujet
+class Sujet {
     private List<Observateur> observateurs = new ArrayList<>();
+    private String etat
 
-    @Override
     public void ajouterObservateur(Observateur observateur) {
         observateurs.add(observateur);
     }
 
-    @Override
     public void supprimerObservateur(Observateur observateur) {
         observateurs.remove(observateur);
     }
 
-    @Override
-    public void notifierObservateurs(String message) {
+    public void notifierObservateurs() {
         for (Observateur observateur : observateurs) {
-            observateur.mettreAJour(message);
+            observateur.mettreAJour(this.etat);
         }
     }
+
+    public void definirEtat(String etat) {
+        this.etat = etat;
+        this.notifierObservateurs()
+    }
+
 }
 
 // Implémentation d'un observateur
@@ -177,7 +177,8 @@ class ObservateurConcret implements Observateur {
     }
 }
 
-public class ExempleObservateur {
+// Exemple d'utilisation
+public class Main {
     public static void main(String[] args) {
         // Création du sujet observable
         SujetConcret sujet = new SujetConcret();
@@ -206,8 +207,7 @@ public class ExempleObservateur {
          * Observateur Observateur 2 a reçu le message : Correction de bugs importante!
          */
     }
-}
-```
+}```
 
 ==Conclusion ==
 
