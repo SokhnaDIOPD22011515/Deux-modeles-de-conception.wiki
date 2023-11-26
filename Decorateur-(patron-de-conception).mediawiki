@@ -1,18 +1,36 @@
-=== Définition ===
+== Définition ==
 
 * Le Décorateur est un patron de conception structurelle qui permet d'ajouter ou supprimer dynamiquement des propriétés (ou des responsabilités) à un objet.
 
 * Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
 
+Son implémentation se fait ainsi :
+
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_Observateur_d%C3%A9finition.png]]
 
-=== Problème ===
-<code>Vous pouvez aussi utiliser <sub>indice</sub> et <sup>exposant</sup>.</code>
+== Exemple de Problème résolvable ==
+Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
+Le client peut choisir un café ou un thé, et peut y ajouter du lait ou du sucre ou les deux.
 
-=== Résolution ===
+Une architecture que l'on ferait naturellement serait ainsi :
+
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_boisson.png]]
+
+Or, si le café se retrouve à agrandir son menu, ce diagramme deviendrait beaucoup trop complexe : 
+
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_boisson_étendu.png]]
+
+Le Décorateur vise à éviter cette problématique.
+
+== Solution et démonstration ==
+
+L'implémentation d'un décorateur pour ce café se ferait ainsi : 
+
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_cafe.png]]
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_cafe2.png]]
 
 
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_de_classe_cafe.png]]
+== Solution ==
 
-=== Solution ===
-
-=== Les limites de notre/nos solutions ===
+== Les limites de notre/nos solutions ==
