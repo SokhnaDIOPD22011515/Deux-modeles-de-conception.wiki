@@ -219,5 +219,5 @@ public class ExempleObservateur {
 
 ==Les limites de cette solution==
 
-==Conclusion : ==
+==Conclusion ==
 Ce modèle de conception est donc idéal dans les situations où plusieurs objets doivent réagir au changement d'état d’un autre objet.
