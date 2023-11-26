@@ -10,7 +10,7 @@ Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant
 
 == Exemple de Problème résolvable ==
 Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
-Le client peut choisir un café ou un thé, et peut y ajouter du lait ou du sucre ou les deux.<br />
+Le client peut choisir un café ou un chocolat chaud, et peut y ajouter du caramel et de la chantilly ou les deux.<br />
 
 * Une architecture que l'on ferait naturellement serait ainsi :
 
@@ -36,35 +36,28 @@ Le Décorateur vise à éviter cette problématique.
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagramme_cafe.png]]
 
-public interface Boisson 
-{
+public interface Boisson {
   public void boire();
 }
 
-public class Cafe implements Boisson 
-{
-  public void boire() 
-  {
+public class Cafe implements Boisson {
+  public void boire() {
     System.out.println("C'est un très bon café");
   }
 }
 
-public class BoissonDecorateur implements Boisson 
-{
+public class BoissonDecorateur implements Boisson {
   protected Boisson boisson;
-  public BoissonDecorateur(Boisson boisson) 
-  {
+  public BoissonDecorateur(Boisson boisson) {
     this.boisson = boisson;
   }
-  public void boire(){
-  System.out.println("C'est une très bonne boisson !");
+  public void boire() {
+    System.out.println("C'est une très bonne boisson !");
   }
 }
 
-public class Sucre extends BoissonDecorateur 
-{
-   public Sucre(Boisson boissonPersonalise) 
-   {
+public class Sucre extends BoissonDecorateur {
+   public Sucre(Boisson boissonPersonalise) {
        super(boissonPersonalise);
        System.out.println("On rajoute du sucre.");
    }
@@ -74,7 +67,6 @@ public class Sucre extends BoissonDecorateur
        System.out.println("La boisson est sucrée !");
    }
 }
-
 
 == Les limites du décorateur ==
 
