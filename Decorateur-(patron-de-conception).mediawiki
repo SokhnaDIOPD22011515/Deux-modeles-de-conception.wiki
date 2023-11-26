@@ -4,7 +4,7 @@
 
 * Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant). De ce fait, il n'y a pas besoin de modifier le corps de la classe d'origine.
 
-https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/assets/115540747/8e40685e-9d39-45ca-a739-6b602f0ee2dc
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Diagramme_Observateur_d%C3%A9finition.png]]
 
 === Problème ===
 <code>Vous pouvez aussi utiliser <sub>indice</sub> et <sup>exposant</sup>.</code>
