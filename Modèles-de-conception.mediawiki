@@ -1,5 +1,12 @@
-Un patron de conception (ou modèle de conception), en '''Programmation Orienté Objet''', est un arrangement caractéristique des objets que l’on va manipuler, ils servent à répondre à un problème de conception d'un logiciel.
+Un '''patron de conception''' (ou modèle de conception), en '''Programmation Orienté Objet''', est un arrangement caractéristique des objets que l’on va manipuler, ils servent à répondre à un problème de conception d'un logiciel.
 
-On distingue trois familles de patrons de conception, ils sont classés selon leur utilisation. Les '''patrons comportementaux''' forment une famille qui déterminent de quelle manière on organise les objets pour que ceux-ci collaborent et expliquent le fonctionnement des algorithmes impliqués.
+On distingue '''trois familles''' de patrons de conception, classés selon leur utilisation:
+* '''Patrons de construction'''
+* '''Patrons structuraux'''
+* '''Patrons comportementaux'''
 
-Ici nous verrons <u>deux modèles de conception</u>, le modèle du [https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Decorateur-(patron-de-conception) Décorateur] et celui de l'[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Observateur Observateur].
+Les '''patrons comportementaux''' forment une famille qui déterminent de quelle manière on organise les objets pour que ceux-ci collaborent et expliquent le fonctionnement des algorithmes impliqués.
+
+Les '''patrons structuraux''' quant à eux, déterminent de quelle manière on organise les classes d'un programme dans une structure plus large (séparant l'interface de l'implémentation).
+
+Ici nous verrons un exemple pour chacun des deux patrons définis ci-dessus : le modèle du  [https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Decorateur-(patron-de-conception) Décorateur] (Patron Structural) et celui de l'[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Observateur Observateur] (Patron Comportemental).
