@@ -10,7 +10,7 @@ Les propriétés s'ajoutent par couche autour de l'objet d'origine (Le composant
 
 == Exemple de Problème résolvable ==
 Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
-Le client peut choisir un café ou un thé, et peut y ajouter du lait ou du sucre ou les deux.
+Le client peut choisir un café ou un thé, et peut y ajouter du lait ou du sucre ou les deux.<br />
 
 * Une architecture que l'on ferait naturellement serait ainsi :
 
