@@ -131,7 +131,6 @@ fonction principal() {
 import java.util.ArrayList;
 import java.util.List;
 
-
 // Observateur
 interface Observateur {
     void mettreAJour(String message);
