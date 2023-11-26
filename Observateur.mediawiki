@@ -123,9 +123,6 @@ fonction principal() {
 
 // Exécution de l'exemple principal()
 ```
-
-====Explications====
-
 ===Implémentation en java===
 
 ```java
@@ -211,10 +208,6 @@ public class ExempleObservateur {
     }
 }
 ```
-
-
-
-==Les limites de cette solution==
 
 ==Conclusion ==
 
