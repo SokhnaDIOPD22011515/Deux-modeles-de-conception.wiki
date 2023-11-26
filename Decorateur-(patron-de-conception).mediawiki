@@ -70,12 +70,9 @@ public class Sucre extends BoissonDecorateur {
 
 == Les limites du décorateur ==
 
-* Une architecture que l'on ferait naturellement serait ainsi :
+Le décorateur présente beaucoup d'avantages :
+* Permet d'étendre le comportement d'un objet dynamiquement sans avoir à créer de nouvelles classes, faisant ainsi économiser de la place
+* Permet de combiner les comportements, afin d'avoir une meilleure réutilisation du code
 
-Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
-Le client peut choisir un café ou un chocolat chaud, et peut y ajouter du caramel et de la chantilly ou les deux.
-
-* Une architecture que l'on ferait naturellement serait ainsi :
-
-Prenons un café qui propose plusieurs boissons à ses clients. Le client peut personnaliser sa boisson comme il le désire.<br />
-Le client peut choisir un café ou un chocolat chaud, et peut y ajouter du caramel et de la chantilly ou les deux.<br />
+Cependant, elle vient ses propres limites qu'il faut prendre en compte lors de son implémentation :
+* Retirer seulement une couche sans retirer les suivantes est délicat
