@@ -128,15 +128,18 @@ fonction principal() {
 ===Implémentation en java===
 
 ```java
+
 import java.util.ArrayList;
 import java.util.List;
 
 // Observateur
+
 interface Observateur {
     void mettreAJour(String message);
 }
 
 // Sujet
+
 class Sujet {
     private List<Observateur> observateurs = new ArrayList<>();
     private String etat
@@ -163,6 +166,7 @@ class Sujet {
 }
 
 // Implémentation d'un observateur
+
 class ObservateurConcret implements Observateur {
     private String nom;
 
@@ -177,6 +181,7 @@ class ObservateurConcret implements Observateur {
 }
 
 // Exemple d'utilisation
+
 public class Main {
     public static void main(String[] args) {
         // Création du sujet observable
@@ -206,7 +211,8 @@ public class Main {
          * Observateur Observateur 2 a reçu le message : Correction de bugs importante!
          */
     }
-}```
+}
+```
 
 ==Conclusion ==
 
