@@ -47,16 +47,15 @@ Ce système de diffusion personnalisé permet donc de ne pas déranger les clien
 
 D’un point de vue technique, ce modèle s’implémente de la manière suivante :
 
-* Une classe Publisher (qui représente l’objet Diffuseur). Elle prend en attribut une liste de Souscripteur (Subscriber) et un état pouvant varier.
-Elle possède plusieurs méthodes dont celle d’ajout et de suppression de Souscripteur à la liste et une autre pour notifier tous les Souscripteur de la liste à chaque changement de son état.
+* Une classe Publisher (qui représente l’objet Diffuseur). Elle prend en attribut une liste de Souscripteur (Subscriber) et un état pouvant varier. Elle possède plusieurs méthodes dont celle d’ajout et de suppression de Souscripteur à la liste et une autre pour notifier tous les Souscripteur de la liste à chaque changement de son état.
 
 * Une classe Subscriber (qui représente l’objet Souscripteur). Elle possède une méthode ‘update()’ qui lui permet de réagir au changement d’état du Publisher pour lequel il est souscrit (c’est-à-dire qu’il fait partie de sa liste) notamment en affichant un message de confirmation. Cette méthode est appelée par le Publisher à chaque changement de son état.
-
 Elle possède également une méthode ‘abonne(publisher)’, (qui appellera la méthode d’ajout de Souscripteur) pour s’ajouter elle-même dans la liste du Publisher en paramètre. Pour se désabonner c’est le même principe.
 
 ===Diagramme UML===
 
-<center>[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204824.png]]  [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]</center>
+<center>[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204824.png]]  [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagrammeObservateur.jpg]]</center>
 
 ===Pseudo Code===
 
