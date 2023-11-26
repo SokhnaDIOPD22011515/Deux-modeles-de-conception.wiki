@@ -13,9 +13,47 @@ Soit deux objets, un '''A''' et un '''B'''.
 L’objet '''A''' souhaite être tenu informé de tout changement d’état de '''B'''. Pour se faire, il va constamment aller vérifier l’état de ce dernier. Si l’état de '''B''' ne change pas, ces vérifications continues seront inutiles.
 
 Le système pourrait agir différemment, l’objet '''B''' pourrait annoncer chacun de ces changements d’état, de ce fait, l’objet '''A''' ne sera plus obligé d’aller vérifier constamment.
+
 Le problème qui peut se poser, c’est si un autre objet '''C''' ne souhaite pas être informé des changements d’état de '''B'''. Dans ce cas, '''C''' se retrouverait dérangé par de multiples annonces de la part de '''B''' qui ne le concerne pas.
 
+===Exemple concret ===
+
+Un client souhaite être tenu informé des derniers produits Apple sortis, pour ce faire, il va aller chaque jour en magasin afin de vérifier si de nouveaux produits sont apparus.
+
+Le magasin pourrait faire des annonces à chaque sortie de nouveau produit pour éviter à leurs clients des aller retour inutiles. Mais cela pourrait déranger les personnes qui ne sont pas intéressées par leur produits.
+
+On aimerait donc trouver un moyen d’informer seulement les clients intéressés par la sortie des nouveaux produits Apple.
+
+
 ==Solution au problème==
+
+L’une des solutions qui pourrait être apportée serait de mettre un système de souscriptions.
+
+L’objet qui change d’état est appelé le <u>diffuseur</u> et celui qui souhaite être informé est le <u>souscripteur</u>. On pourrait mettre en place un système de souscription où le souscripteur s’inscrit à un diffuseur afin de '''recevoir des notifications''' des changements d’état de ce dernier.
+
+De ce fait, '''un objet C''' ne voulant pas être dérangé et ne souhaitant pas être informé par les changements d’état du diffuseur, ne s’abonne pas à ce dernier, il ne recevra donc pas de notification qui ne le concerne pas et ne sera pas dérangé.
+
+===Exemple concret ===
+
+Si nous reprenons l'exemple du magasin et du client, nous pouvons apporter la solution de la manière suivante : 
+
+Le magasin Apple va tenir une liste de souscripteurs, lorsqu'un client est intéressé par la sortie des nouveaux produits de la marque, il va s’abonner au magasin et donc ajouter son nom à la liste des souscripteurs. De cette façon, le client ne vérifiera plus constamment le magasin, mais souscrit pour recevoir des notifications à chaque sortie de produit.
+
+Le magasin va donc procéder ainsi pour tous les clients de sa liste d'abonnés en les notifiant à chaque sortie de nouveaux produits et donc leur éviter des vérifications inutiles.
+
+Ce système de diffusion personnalisé permet donc de ne pas déranger les clients qui ne sont pas intéressés par les nouveautés de la marque.
+
+===Fonctionnement===
+
+D’un point de vue technique, ce modèle s’implémente de la manière suivante :
+
+* Une classe Publisher (qui représente l’objet Diffuseur). Elle prend en attribut une liste de Souscripteur (Subscriber) et un état pouvant varier.
+Elle possède plusieurs méthodes dont celle d’ajout et de suppression de Souscripteur à la liste et une autre pour notifier tous les Souscripteur de la liste à chaque changement de son état.
+
+* Une classe Subscriber (qui représente l’objet Souscripteur). Elle possède une méthode ‘update()’ qui lui permet de réagir au changement d’état du Publisher pour lequel il est souscrit (c’est-à-dire qu’il fait partie de sa liste) notamment en affichant un message de confirmation. Cette méthode est appelée par le Publisher à chaque changement de son état.
+
+Elle possède également une méthode ‘abonne(publisher)’, (qui appellera la méthode d’ajout de Souscripteur) pour s’ajouter elle-même dans la liste du Publisher en paramètre. Pour se désabonner c’est le même principe.
+
 ===Diagramme UML===
 
 <center>[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204824.png]]  [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]</center>
@@ -177,4 +215,9 @@ public class ExempleObservateur {
 
 ====Explications====
 
+
+
 ==Les limites de cette solution==
+
+==Conclusion : ==
+Ce modèle de conception est donc idéal dans les situations où plusieurs objets doivent réagir au changement d'état d’un autre objet.
