@@ -36,6 +36,7 @@ Le Décorateur vise à éviter cette problématique.
 
 [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagramme_cafe.png]]
 
+```java
 public interface Boisson {
   public void boire();
 }
@@ -67,6 +68,8 @@ public class Sucre extends BoissonDecorateur {
        System.out.println("La boisson est sucrée !");
    }
 }
+```
+
 
 == Les limites du décorateur ==
 
