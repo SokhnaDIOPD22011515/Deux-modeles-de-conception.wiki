@@ -54,8 +54,9 @@ Elle possède également une méthode ‘abonne(publisher)’, (qui appellera la
 
 ===Diagramme UML===
 
-<center>[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204824.png]]  [[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/Capture%20d'%C3%A9cran%202023-11-23%20204635.png]]
-[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagrammeObservateur.jpg]]</center>
+<center>
+[[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/blob/main/diagrammeObservateur.jpg]]
+</center>
 
 ===Pseudo Code===
 
