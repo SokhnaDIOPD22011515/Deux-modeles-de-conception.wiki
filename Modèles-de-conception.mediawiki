@@ -1,5 +1,5 @@
 Un patron de conception (ou modèle de conception), en '''Programmation Orienté Objet''', est un arrangement caractéristique des objets que l’on va manipuler, ils servent à répondre à un problème de conception d'un logiciel.
 
-On distingue trois familles de patrons de conception, ils sont classés selon leur utilisation. Les patrons comportementaux forment une famille qui déterminent de quelle manière on organise les objets pour que ceux-ci collaborent et expliquent le fonctionnement des algorithmes impliqués.
+On distingue trois familles de patrons de conception, ils sont classés selon leur utilisation. Les '''patrons comportementaux''' forment une famille qui déterminent de quelle manière on organise les objets pour que ceux-ci collaborent et expliquent le fonctionnement des algorithmes impliqués.
 
-Ici nous verrons deux modèles de conception, le modèle du [https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Decorateur Décorateur] et celui de l'[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Observateur Observateur].
+Ici nous verrons <u>deux modèles de conception</u>, le modèle du [https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Decorateur-(patron-de-conception) Décorateur] et celui de l'[https://github.com/SokhnaDIOPD22011515/Deux-modeles-de-conception/wiki/Observateur Observateur].
