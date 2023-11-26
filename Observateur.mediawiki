@@ -217,3 +217,9 @@ public class Main {
 ==Conclusion ==
 
 Ce modèle de conception est donc idéal dans les situations où plusieurs objets doivent réagir au changement d'état d’un autre objet.
+
+==Sources==
+
+* ''https://refactoring.guru/fr/design-patterns/observer''
+* ''https://fr.wikipedia.org/wiki/Observateur_(patron_de_conception)''
+* ChatGPT
